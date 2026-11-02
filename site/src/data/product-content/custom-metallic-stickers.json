@@ -34,6 +34,10 @@
       "html": "<p>Gloss is the default and gives the mirror look most buyers picture. Matte laminate over the same film turns it into a brushed or satin metal, which hides fingerprints and photographs without glare; it is the right choice for a product that will be handled and shot for online listings. Spot UV on a matte metallic base gives a gloss logo on a satin field, which is as close to a multi-process foil job as a sticker gets.</p><p>Lamination is recommended on every metallic order that will be touched regularly. The metallized layer scratches more visibly than white vinyl, and a clear laminate takes that off the table. Across <a href=\"/product-category/by-material/\">the full range of sticker materials we print</a>, metallic is the one where we push lamination hardest.</p>"
     },
     {
+      "h2": "Metal decals, foil stickers and aluminum tags compared",
+      "html": "<p>Buyers look for this product under several names, and they do not all mean the same thing. Custom metal decals and metal stickers almost always mean the metallized vinyl we print here, a thin film with a mirror layer that reads as polished metal from a step away. Custom foil stickers can mean that too, or they can mean hot-stamped foil, where a heated die presses metal leaf onto paper. Aluminum stickers are a third thing, a thin sheet of real metal with an adhesive back.</p><ul><li><strong>Metallized vinyl.</strong> What we print. Full color over gold or silver film, any die cut shape, from 100 pieces, and flexible enough for bottles and curved cases.</li><li><strong>Hot-stamped foil.</strong> Real leaf with a slight raised feel, but every design needs its own metal die, and each pass lays down one foil color.</li><li><strong>Aluminum tags.</strong> Rigid plates for serial numbers and equipment nameplates. A different product, and not one we make.</li></ul><p>For a logo seal, a bottle label or a helmet decal, metallized vinyl gives the foil look at sticker pricing and takes printed color in the same pass. If the job is single-color lettering for a van or a boat, read through <a href=\"/product/die-cut-decals/\">our die cut vinyl decal page</a> before you decide.</p>"
+    },
+    {
       "h2": "Quantities, pricing and ordering metallic sticker printing",
       "html": "<p>Metallic film costs more per square foot than white vinyl, so keep the sticker compact and the price stays close to standard. A 1.5-inch gold seal at 500 pieces is a small premium over the same seal in white; a 5-inch decal is a larger one. Pricing starts at $0.30 per sticker, the minimum is 100 per design, and runs move from digital to offset as quantity grows.</p><p>Send the artwork and the finished size in inches, tell us gold or silver and which elements stay metal, and a proof follows within a business day. Production is 5 to 7 business days after approval, FedEx shipping anywhere in the United States is free, and rush is available if you ask when you get the quote. Metallic pieces can ship together with any other product from <a href=\"/\">the Die Cut Stickers catalog</a>, which is how most packaging sets are ordered.</p>"
     }
@@ -136,6 +140,14 @@
     {
       "q": "What artwork do you need for metallic sticker printing?",
       "a": "A vector file (PDF, AI, EPS or SVG) at finished size, with a note or a separate layer showing which elements stay metal and which get white backing. A 300 dpi PNG on a transparent background is fine too. We build the white layer and send a proof before anything prints."
+    },
+    {
+      "q": "Are custom foil stickers the same as hot foil stamped labels?",
+      "a": "No. Our custom foil stickers are printed on a metallized vinyl film, so the shine comes from the material itself and full color can be printed over it. Hot foil stamping presses metal leaf onto paper with a heated die, which adds a setup cost per design and limits each pass to a single foil color."
+    },
+    {
+      "q": "Do you print metallic self-adhesive labels in wholesale quantities?",
+      "a": "Yes. Metallic labels run from 100 pieces up to several thousand per design, on sheets, as single die cut pieces or on rolls, and the price per label drops as the count rises. Long runs of one design can move to offset printing for a lower unit cost, and production stays at 5 to 7 business days after proof approval."
     }
   ]
 }
