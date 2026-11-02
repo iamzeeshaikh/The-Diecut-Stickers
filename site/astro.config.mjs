@@ -81,9 +81,21 @@ function goneNamespaces() {
           headers: { 'x-robots-tag': 'noindex, nofollow' },
         }));
 
-        config.routes.splice(fsIndex, 0, ...routes);
+        /*
+         * The old Yoast sitemaps (sitemap_index.xml, page-sitemap.xml, ...) are
+         * still registered in Bing and get requested by crawlers. They end in
+         * .xml, so like wp-content they can never reach an Astro route; send them
+         * to the one flat sitemap with a 301 instead of a 404.
+         */
+        const legacySitemaps = {
+          src: '^/(sitemap_index|page-sitemap|post-sitemap|product-sitemap|product_cat-sitemap|product_tag-sitemap|category-sitemap|post_tag-sitemap|author-sitemap|wp-sitemap)\\.xml$',
+          status: 301,
+          headers: { Location: '/sitemap.xml' },
+        };
+
+        config.routes.splice(fsIndex, 0, ...routes, legacySitemaps);
         await writeFile(configPath, JSON.stringify(config, null, 2));
-        logger.info(`injected ${routes.length} permanent-410 route(s): ${GONE_NAMESPACES.join(', ')}`);
+        logger.info(`injected ${routes.length} permanent-410 route(s): ${GONE_NAMESPACES.join(', ')}, plus legacy sitemap 301s`);
       },
     },
   };
