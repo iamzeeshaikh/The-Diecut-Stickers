@@ -131,7 +131,7 @@ from the container's own dimensions rather than a standard size chart.
 
 For anything at the top of that list, a bigger piece needs a material that can
 handle both the area and the application method, which is what
-[large die cut stickers in custom shapes](/product/large-die-cut-stickers/) are
+[large custom stickers up to 24 by 36 inches](/product/custom-large-stickers/) are
 built for.
 
 ## How size affects what you pay

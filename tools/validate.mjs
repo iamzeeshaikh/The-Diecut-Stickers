@@ -93,7 +93,9 @@ async function main() {
     .split('\n')
     .slice(1)
     .filter(Boolean);
-  const redirected = new Set(['/cart/', '/checkout/', '/my-account/', '/main-page/']);
+  const redirected = new Set(['/cart/', '/checkout/', '/my-account/', '/main-page/',
+    // merged into their custom-* siblings 2026-12-03, 301 routes in site/src/pages/product/
+    '/product/die-cut-car-stickers/', '/product/holographic-die-cut-stickers/', '/product/large-die-cut-stickers/']);
   const unmapped = [];
   for (const line of inv) {
     const m = line.match(/^(https:\/\/thediecutstickers\.com[^,]*)/);

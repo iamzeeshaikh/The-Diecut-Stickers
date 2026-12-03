@@ -84,7 +84,7 @@ carrier film laid over the face that holds every piece in position while the
 liner is removed, so lettering and multi-part artwork transfer as one aligned
 unit instead of thirty loose pieces. That three-layer sandwich, liner plus decal
 plus transfer tape, is what most people in the trade actually mean by "decal."
-Our [car decals applied with transfer tape](/product/die-cut-car-stickers/) ship
+Our [custom car stickers and decals](/product/custom-car-stickers/) ship
 this way as standard, with application instructions, because a fleet marking
 applied one letter at a time never lines up.
 

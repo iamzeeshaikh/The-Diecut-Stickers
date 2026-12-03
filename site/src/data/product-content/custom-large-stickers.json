@@ -15,7 +15,7 @@
   "sections": [
     {
       "h2": "From 12 inches up: stickers you read from across the room",
-      "html": "<p>Once a sticker passes about a foot across, it stops behaving like a sticker and starts behaving like a sign. It needs a wet application or a hinge to go on flat, the artwork has to hold up when a face or a logo is blown up to 2 ft, and anything bigger than 24\" x 36\" has to be split into panels. This page covers that: rectangles, squares, circles and full-bleed panels from 12\" to 24\" x 36\". The sibling product, <a href=\"/product/large-die-cut-stickers/\">the large die cut sticker page</a>, is the same scale but contour cut to the outline of the art, which is what you want for a big logo or mascot with no background. Choose this page for panels, posters that stick, floor graphics, wall murals and vehicle sides where the sticker is a block.</p><p>Jobs we see often: shop wall graphics, trade show booth panels, truck and trailer sides, floor arrows and social distancing marks, equipment ID plates, bin and dumpster labels, and garage door and gym murals.</p>"
+      "html": "<p>Once a sticker passes about a foot across, it stops behaving like a sticker and starts behaving like a sign. It needs a wet application or a hinge to go on flat, the artwork has to hold up when a face or a logo is blown up to 2 ft, and anything bigger than 24\" x 36\" has to be split into panels. This page covers that: rectangles, squares, circles and full-bleed panels from 12\" to 24\" x 36\". Any of them can also be die cut to the outline of the art, which is what you want for a big logo or mascot with no background around it. Keep the rectangle for panels, posters that stick, floor graphics, wall murals and vehicle sides where the sticker is a block.</p><p>Jobs we see often: shop wall graphics, trade show booth panels, truck and trailer sides, floor arrows and social distancing marks, equipment ID plates, bin and dumpster labels, and garage door and gym murals.</p>"
     },
     {
       "h2": "Big sizes and where they go",
@@ -24,6 +24,10 @@
     {
       "h2": "Artwork that survives being blown up to two feet",
       "html": "<p>Most large sticker jobs are held up by the file, not the print. A logo pulled off a website is a few hundred pixels wide; at 24\" it prints as blocks.</p><ul><li><strong>Vector first</strong>: AI, EPS, SVG or PDF files scale to any size with clean edges. Logos, text and flat illustrations should always come this way.</li><li><strong>Photos and raster art</strong>: 150 dpi at final size is enough for a sticker viewed from a few feet; 300 dpi if it is read up close. A 24\" x 36\" photo at 150 dpi is 3,600 x 5,400 pixels.</li><li><strong>Bleed</strong>: extend backgrounds 0.125\" past the trim on every side so a trimming shift never leaves a white edge.</li><li><strong>Text size</strong>: 1\" of letter height per 10 ft of viewing distance is a comfortable rule for walls and vehicles.</li><li><strong>Panel splits</strong>: if the design will be tiled, keep faces, logos and text at least 2\" away from where seams will fall; we mark the seams on the proof.</li><li><strong>Color</strong>: supply Pantone references for brand colors. Large flat areas show a mismatch far more than a small sticker does.</li></ul>"
+    },
+    {
+      "h2": "Large logos cut to their outline, in bulk",
+      "html": "<p>At 2 feet across, a square of vinyl shows every ripple and edge from across a parking lot. Cutting the sticker to the outline of the logo removes that background, so a crest on a gym wall or a mascot on a trailer reads as if it were painted on.</p><ul><li>Schools and leagues order a crest in bulk for team trailers, bus sides, locker room walls and parents' rear windows.</li><li>Fleets order a door logo at 18 to 24 inches for every truck, with unit numbers as a separate small sticker.</li><li>Storefronts get the logo mirror printed on clear vinyl and applied inside the glass, away from weather.</li><li>Detached parts of a big design, such as the dot over an i, get a thin bridge so the piece arrives whole. Bridges are marked on the proof and you can decline them.</li></ul><p>The 100 piece minimum applies per design, not per size, so 24, 18 and 12 inch versions of one logo can share an order.</p>"
     },
     {
       "h2": "Applying a big sticker without bubbles",
@@ -136,6 +140,18 @@
     {
       "q": "Why are large stickers priced per sticker if the size varies so much?",
       "a": "Prices start at $0.30 per sticker as a floor and rise with the printed area, material and laminate, so a 24\" x 36\" outdoor panel costs many times a 12\" indoor square. Quantity still brings the unit price down. Send the sizes and the surface and we quote the actual numbers."
+    },
+    {
+      "q": "Why did you add bridges to my large die cut sticker on the proof?",
+      "a": "Because a detached element, such as a dot over an i or a separate letter, would arrive as its own loose piece and have to be positioned by eye on a 2 foot graphic. A bridge is a narrow strip of clear or background-color vinyl that keeps the pieces in place. It is marked in magenta on the proof, and you can decline it."
+    },
+    {
+      "q": "Can large die cut sports decals go on a team trailer or bus?",
+      "a": "Yes. Trailer sides are flat aluminum or fiberglass and take a 24 inch mascot well. Bus sides have rivets and body lines; keep the sticker between them, because vinyl bridged over a rivet lifts within weeks. Clean with alcohol, use the hinge method, and allow 72 hours before the first wash."
+    },
+    {
+      "q": "Can I order bulk die cut stickers in several sizes of one logo?",
+      "a": "Yes. The 100 piece minimum applies per design, not per size, so a 24 inch version for trailers, an 18 inch for doors and a 12 inch for windows can share one order. Each size is priced on its own dimensions. Send the artwork once and list the sizes and counts on the quote."
     }
   ]
 }

@@ -30,7 +30,7 @@
     },
     {
       "h2": "Artwork rules that decide whether a shape will cut",
-      "html": "<p>A die cut needs a vector outline (AI, EPS, SVG or PDF) or a PNG with a transparent background at 300 dpi that we can trace. Points narrower than 0.1 inch, stems thinner than 0.08 inch and inside corners sharper than about 30 degrees do not cut reliably; we round or thicken them on the proof and show you the change. Text that is meant to be cut as separate letters becomes a single sticker with a clear or white bridge between letters unless you want individual pieces. If you are unsure, send the file through the quote form and we return a proof with the cut line drawn in red before anything is printed. Above about 12 inches the rules shift again, because detached parts of a design need bridges to stay in one piece, which <a href=\"/product/large-die-cut-stickers/\">the large die cut sticker page</a> explains with examples.</p>"
+      "html": "<p>A die cut needs a vector outline (AI, EPS, SVG or PDF) or a PNG with a transparent background at 300 dpi that we can trace. Points narrower than 0.1 inch, stems thinner than 0.08 inch and inside corners sharper than about 30 degrees do not cut reliably; we round or thicken them on the proof and show you the change. Text that is meant to be cut as separate letters becomes a single sticker with a clear or white bridge between letters unless you want individual pieces. If you are unsure, send the file through the quote form and we return a proof with the cut line drawn in red before anything is printed.</p>"
     }
   ],
   "faqs": [

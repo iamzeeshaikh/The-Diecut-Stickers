@@ -15,11 +15,15 @@
   "sections": [
     {
       "h2": "Bumpers, doors, tailgates and glass: what this page covers",
-      "html": "<p>A car is the hardest place a sticker can live. It bakes on a parking lot at 140°F, gets hit with brushes and 1,200 psi water every other week, and sits in road salt all winter. So every car sticker we print starts with outdoor vinyl, a gloss or matte laminate over the ink, and an adhesive that keeps its grip on factory paint and glass. This page is the general car sticker product: bumper stickers, rectangular and oval window decals, door and tailgate logos, hood stripes, club and dealer stickers and fleet markings, in any shape or size.</p><p>The nearest sibling is our die cut car sticker, which is the same vinyl trimmed tightly to the outline of the artwork, with no background, so a logo or a mascot sits on the paint as if it were painted on. If you want that contour-cut look, <a href=\"/product/die-cut-car-stickers/\">the die cut car sticker page</a> is the one to order from. If you want a classic rectangle or oval, a printed background, a window panel or a long run of fleet decals with unit numbers, stay here.</p>"
+      "html": "<p>A car is the hardest place a sticker can live. It bakes on a parking lot at 140°F, gets hit with brushes and 1,200 psi water every other week, and sits in road salt all winter. So every car sticker we print starts with outdoor vinyl, a gloss or matte laminate over the ink, and an adhesive that keeps its grip on factory paint and glass. This page is the general car sticker product: bumper stickers, rectangular and oval window decals, door and tailgate logos, hood stripes, club and dealer stickers and fleet markings, in any shape or size.</p><p>Any of these can also be die cut to the outline of the artwork instead of sitting in a rectangle. With no background around it, a team crest on a rear window or a mascot on a tailgate looks painted on, and there is no square corner for a car wash brush to catch. Choose a rectangle or oval for a slogan, a phone number or a long run of fleet decals with unit numbers; choose a die cut shape when the logo itself is the design.</p>"
     },
     {
       "h2": "Which build goes where on the vehicle",
       "html": "<p>Where the sticker goes on the car decides the material more than the design does. A rear window and a plastic bumper want different things.</p><table><thead><tr><th>Placement</th><th>Material</th><th>Adhesive</th><th>Typical life</th><th>Notes</th></tr></thead><tbody><tr><td>Bumper</td><td>4 mil white vinyl, laminate</td><td>Permanent</td><td>3 to 5 years</td><td>Thicker film survives scrapes and pressure washing</td></tr><tr><td>Door, tailgate, hood</td><td>3 mil white vinyl, laminate</td><td>Permanent or removable</td><td>Up to 5 years</td><td>Removable for leased vehicles and resale</td></tr><tr><td>Outside of window</td><td>Clear vinyl, laminate, white ink layer</td><td>Permanent</td><td>3 to 4 years</td><td>Glass shows through around the art</td></tr><tr><td>Inside of window</td><td>Clear vinyl, reverse printed</td><td>Permanent</td><td>5 years and more</td><td>Protected from weather and scrapers</td></tr><tr><td>Fleet markings seen at night</td><td>Reflective vinyl, laminate</td><td>Permanent</td><td>3 to 5 years</td><td>Headlights light it up at 500 feet</td></tr></tbody></table><p>Matte laminate hides fine scratches and looks right on a matte wrap or a work truck; gloss matches factory clear coat and makes colors deeper. For trucks, trailers and service vans that work after dark, <a href=\"/product/reflective-stickers/\">our custom reflective sticker page</a> covers the reflective film in detail.</p>"
+    },
+    {
+      "h2": "Die cut car stickers: crests, mascots and motorcycle pieces",
+      "html": "<p>A shaped sticker follows the same rules as the rest of this page, with a few that only apply once the outline is the edge.</p><ul><li>Rear window logos read from the car behind at 5 to 8 inches wide. Past about 10 inches they start to block the mirror view.</li><li>Bumper pieces look right at 4 to 6 inches, and rounded outlines last longer than sharp points under car wash brushes.</li><li>Motorcycle tanks, fairings and helmets take pieces under 6 inches in laminated 3 mil vinyl. Avoid long thin tails that cannot bend round a curve, and keep helmet stickers on the smooth shell, never over vents.</li><li>Skip the top of the dashboard, where heat under the windshield cooks the adhesive, and textured plastic trim, which the vinyl bridges instead of gripping.</li></ul><p>Car clubs often split the 100 piece minimum across two sizes of one crest, for example 50 at 4 inches for bumpers and 50 at 7 inches for rear windows.</p>"
     },
     {
       "h2": "Car sticker design that reads from the next lane",
@@ -136,6 +140,18 @@
     {
       "q": "Can custom car stickers be rushed for a car show date?",
       "a": "Yes. Standard production is 5 to 7 business days after you approve the proof, with delivery inside 8 to 10 business days. Give us the show date on the quote request and we schedule rush production to meet it. Approving the proof the same day it arrives is the biggest time saver on your side."
+    },
+    {
+      "q": "Do die cut car stickers work on motorcycle tanks and helmets?",
+      "a": "Yes, with two limits. Keep the piece under about 6 inches so it conforms to the curve without creasing, and avoid shapes with long thin tails that cannot bend. Fuel splashes wipe off the laminate without harm. On a helmet, apply only to the smooth shell, never over vents."
+    },
+    {
+      "q": "What size works for a die cut sticker on a rear window?",
+      "a": "Between 5 and 8 inches wide reads from the next car at a stoplight. Go smaller and the logo becomes a shape nobody can identify; go wider than 10 inches and it starts to block the mirror view. Measure the flat area of your glass above the defroster lines before choosing."
+    },
+    {
+      "q": "Are die cut car stickers different from vinyl car decals?",
+      "a": "Yes. A die cut car sticker is a printed, laminated piece on a backing that you peel and stick, best under 24 inches. A car decal is usually cut vinyl lettering or a large graphic applied with transfer tape. Decals suit fleet lettering and big panels; stickers suit logos, crests and shapes."
     }
   ]
 }

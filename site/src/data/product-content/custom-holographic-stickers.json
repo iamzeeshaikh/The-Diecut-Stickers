@@ -14,12 +14,16 @@
   ],
   "sections": [
     {
-      "h2": "How holographic film works, and what the die cut holographic page is for",
-      "html": "<p>Holographic film is a silver base with a pattern embossed into it at a scale finer than a hair. Tilt it and the pattern bends light into bands of color, so the sticker looks different from every angle and under every lamp. Nothing is printed to make that happen; it is the film itself. What we print on top is your artwork in CMYK, with a white ink layer underneath wherever you want a color to read as a flat, true color instead of a shimmering one.</p><p>This is the material page: holographic film in squares, circles, rolls, kiss cut sheets and contour cuts, for labels as much as for stickers. If the shape is the point, say a mascot cut tightly to its outline so the rainbow edge traces the drawing, the <a href=\"/product/holographic-die-cut-stickers/\">holographic die cut sticker page</a> goes deeper on borders and cut lines for that kind of job. Come here to work out whether holographic is the right base at all, and how to set the art up for it.</p>"
+      "h2": "How holographic film works, and when to cut it to shape",
+      "html": "<p>Holographic film is a silver base with a pattern embossed into it at a scale finer than a hair. Tilt it and the pattern bends light into bands of color, so the sticker looks different from every angle and under every lamp. Nothing is printed to make that happen; it is the film itself. What we print on top is your artwork in CMYK, with a white ink layer underneath wherever you want a color to read as a flat, true color instead of a shimmering one.</p><p>This page covers holographic film in every format: squares, circles, rolls, kiss cut sheets and stickers die cut to the outline of your artwork, for labels as much as for stickers. Cutting to the outline changes the look more on this film than on any other, because the rainbow only exists where the drawing is, so every edge of a character or a logo catches light instead of a square background competing with it.</p>"
     },
     {
       "h2": "Deciding which parts of the design shine and which stay solid",
       "html": "<p>The single biggest decision on a holographic order is where the white ink goes. The film shows through anything printed without white behind it, which is the effect most buyers want, but it also makes a logo hard to read if the whole thing is left open. The usual answer is a mix.</p><table><thead><tr><th>Artwork area</th><th>White ink</th><th>What you see</th><th>Use it for</th></tr></thead><tbody><tr><td>Logo and body text</td><td>Yes, full</td><td>Solid, accurate brand color</td><td>Anything that has to be read at a glance</td></tr><tr><td>Background shapes</td><td>None</td><td>Full rainbow shift</td><td>Borders, badges, starbursts</td></tr><tr><td>Tinted areas</td><td>None, color at 20 to 50 percent</td><td>Colored shimmer</td><td>Gradients, glows, metallic-looking fills</td></tr><tr><td>Thin outlines</td><td>Partial</td><td>Crisp line with a slight sparkle</td><td>Line art, lettering outlines</td></tr></tbody></table><p>We build the white layer from your file and show it on the proof as its own view. A good rule for first-time buyers: back everything you would print on a white label, leave the decorative parts open, and check the proof on screen with the brightness up.</p>"
+    },
+    {
+      "h2": "Die cut holographic shapes: borders, edges and seals",
+      "html": "<p>Once a holographic sticker is cut to the outline of the art, three small decisions change how it looks, and all of them are set on the free proof.</p><ul><li><strong>Border width.</strong> We cut about 0.0625 inches outside the artwork by default. Widen it to 0.125 inches for a visible rainbow halo around a dark design.</li><li><strong>Bare film or a printed edge.</strong> Leave the border unprinted and it reads as liquid silver. Print it in a color over white ink and the edge becomes a clean outline with no film showing.</li><li><strong>Black.</strong> Solid black blocks the film, so it stays readable for text and outlines, and it makes the shimmer next to it look brighter.</li><li><strong>Seals.</strong> A 1.5 to 2 inch logo shape on permanent adhesive, placed across a box flap, tears instead of peeling cleanly. On kraft boxes the contrast is strongest.</li></ul><p>Keep shaped pieces at about 1 inch or larger. Below that the embossed pattern is as big as the artwork and fine type blurs into it.</p>"
     },
     {
       "h2": "Holographic labels on packaging, seals and limited editions",
@@ -119,7 +123,7 @@
     },
     {
       "q": "Do you offer holographic die cut shapes or only circles and squares?",
-      "a": "Any shape. Circles, squares and rounded rectangles are the cheapest to cut. Custom contours around a logo or character cost a little more on complex outlines and are covered in detail on the holographic die cut page. Kiss cut sheets and rolls are also available."
+      "a": "Any shape. Circles, squares and rounded rectangles are the cheapest to cut. Custom contours around a logo or character cost a little more on complex outlines, and the border, edge and white ink choices for those shapes are shown on the free proof. Kiss cut sheets and rolls are also available."
     },
     {
       "q": "Can holographic stickers be removed from a laptop without residue?",
@@ -136,6 +140,18 @@
     {
       "q": "How many holographic stickers can I order per design?",
       "a": "From 100 up to tens of thousands. Short runs print digitally; long runs move to offset for a lower unit price. Each design needs its own 100-piece minimum, and different designs can share one shipment. Production is 5 to 7 business days regardless of count unless you ask for rush."
+    },
+    {
+      "q": "Can a holographic die cut sticker have a solid color border instead of a rainbow edge?",
+      "a": "Yes. We print the border in your chosen color over a white ink layer, then cut just outside it, so the edge reads as a clean colored outline with no visible film. White borders are the most common; a black border makes the shimmer inside the shape look brighter by contrast."
+    },
+    {
+      "q": "Does black print on a holographic die cut sticker still show the rainbow?",
+      "a": "No. A solid black area blocks the film, so that part of the sticker looks plain black and stays readable, which is why black works well for text and outlines. A 50 percent gray or a dark tint lets some shimmer through. If you want black that shifts color, ask for a dark tint over bare film instead."
+    },
+    {
+      "q": "Can holographic die cut stickers be used as tamper seals on boxes?",
+      "a": "Yes, with permanent adhesive. A 1.5 to 2 inch seal cut to your logo and placed across the box flap tears rather than peeling cleanly, which is what a seal should do. On kraft boxes the contrast is strongest. For glass jars we suggest a slightly larger piece so the seal wraps over the lid edge."
     }
   ]
 }
